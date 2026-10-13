@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.astro/
+.wrangler/
+.env
+.env.*
+assets/photos-src/
+*.zip
+contract/
+.DS_Store
+Thumbs.db
